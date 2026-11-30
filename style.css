@@ -69,3 +69,41 @@ footer{background:#102126;color:#c8d8d1;padding:25px 8vw;gap:18px}footer a{color
 .viewer-close{position:absolute;top:18px;right:20px;border:1px solid #ffffff66;background:#ffffff18;color:white;width:44px;height:44px;border-radius:50%;font-size:28px;cursor:pointer}
 @media(max-width:700px){.human-note{padding:27px 7vw;align-items:flex-start;flex-direction:column;gap:15px}.journey-card{grid-template-columns:1fr;padding:22px}.journey-card ol{gap:5px}.journey-card li{font-size:9px}.contact-invite{font-size:12px}}
 @media(max-width:390px){.journey-card ol{grid-template-columns:repeat(2,1fr)}}
+
+
+/* GREEN ENERGY ART DIRECTION — renewable power / intelligent infrastructure */
+:root{--ink:#071d16;--muted:#5e7469;--paper:#f5f8f2;--surface:#ffffff;--soft:#eaf3e8;--accent:#38d66b;--accent-dark:#1eaa50;--teal:#087f45;--line:#d8e6d8;--shadow:0 22px 65px rgba(3,35,20,.14)}
+::selection{background:#b9f7c9;color:#062313}
+body{background:var(--paper);color:#0a2117}
+.topbar{background:rgba(6,27,18,.94);border-bottom:1px solid rgba(148,255,174,.13);color:#effff2}
+.brand span{color:#53ed80}
+.topbar nav>a{color:#c6ddcb}.topbar nav>a:hover{color:#fff}.topbar nav>a:after{background:#53ed80}
+.nav-cta{background:#39d86d;color:#052012}.nav-cta:hover{background:#75f39a;color:#052012}
+.lang-btn{border-color:#37654a;color:#e7f8eb}.lang-btn.active{background:#39d86d;color:#062012;border-color:#39d86d}
+.hero{background:radial-gradient(ellipse at 75% 24%,rgba(51,235,112,.20),transparent 38%),radial-gradient(ellipse at 8% 90%,rgba(15,128,66,.16),transparent 36%),linear-gradient(125deg,#061a12 0%,#092719 52%,#0c3820 100%);color:#f2fff4}
+.hero:before{border-color:rgba(91,255,139,.18);box-shadow:0 0 0 35px rgba(91,255,139,.035),0 0 0 75px rgba(91,255,139,.025)}
+.hero:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(69,255,129,.055) 50%,transparent 65%);background-size:220% 100%;animation:energySweep 12s linear infinite;pointer-events:none}
+@keyframes energySweep{to{background-position:-220% 0}}
+.hero h1 em,h2 em{color:#58ed83}.eyebrow,.section-label{color:#15934e}.hero .eyebrow{color:#8af5a8}.hero h2{color:#e2f7e7}.intro{color:#b6d4bd}
+.primary{background:#43e477;color:#052414}.primary:hover{background:#7df5a1}.secondary{border-color:rgba(205,255,215,.48);background:rgba(255,255,255,.04);color:#eaffef}.secondary:hover{background:rgba(255,255,255,.12)}
+.quickfacts span{border-color:rgba(201,255,214,.18);background:rgba(255,255,255,.055);color:#c8e8d0}
+.hero-visual:before{border-color:rgba(92,255,143,.5)}.hero-visual img{box-shadow:0 22px 70px rgba(0,0,0,.35),0 0 55px rgba(47,231,105,.13)}.visual-tag{background:#071d14;border:1px solid rgba(110,255,151,.25)}.visual-tag b{color:#7cf59c}
+.strip{background:#03150d;color:#c9f5d3}.strip i{color:#51e77d}
+.human-note{background:linear-gradient(100deg,#eaf6e9,#f4f8ef);border-color:#d8ead8}.handwritten{color:#087f45}.human-note-inner p{color:#102b1b}.note-dot{background:#3ddc70;box-shadow:0 0 0 7px rgba(61,220,112,.15)}
+.section-label{color:#0a8b48}.chips span:hover{border-color:#4bcf77}
+.dark{background:radial-gradient(ellipse at 85% 15%,rgba(41,196,93,.13),transparent 34%),linear-gradient(145deg,#061b12,#0b2a1b);color:#f2fff4}.dark .section-label{color:#72e995}.dark p{color:#bfd9c5}.dark h2 em{color:#5deb88}
+.skill-grid article>b{background:rgba(57,216,109,.15);color:#76f39a}.skill-grid small{color:#8be9a5}.skill-grid article:hover{border-color:rgba(91,239,133,.65);background:rgba(63,220,109,.08)}
+.status{background:#e8f8eb;border-color:#c2e9cb;color:#087f45}.gallery figure{box-shadow:0 10px 28px rgba(7,42,20,.10)}.project-grid article:hover{box-shadow:0 14px 32px rgba(7,42,20,.10)}.text-link{background:#e1f5e5;color:#087f45}.text-link:hover{background:#c9f0d2}
+.pale{background:#eaf3e8}.timeline{border-color:#b9d7bf}.timeline article:before{box-shadow:0 0 0 5px #eaf3e8;background:#29bd5c}.timeline b{color:#173d25}.cert-grid span,.timeline time,.edu time{color:#0a8b48}
+.contact{background:radial-gradient(ellipse at 90% 10%,rgba(44,206,99,.16),transparent 36%),#eaf4e9}.contact-grid a:hover{border-color:#61d585}.contact-invite{border-color:#d1e8d5}.invite-icon{background:#e0f8e6;color:#078844}.contact-invite b{color:#0a2b18}
+.journey-card{background:linear-gradient(125deg,#e4f5e6,#f2f8ef);border-color:#d3ead7}.journey-card li b{background:#0a3b20;color:#caffd5}
+footer{background:#03150d;color:#c8e8d0}footer a{color:#65ed8d}
+/* Responsive motion and interaction cues */
+html{scroll-padding-top:100px}.topbar{box-shadow:0 8px 30px rgba(0,0,0,.08)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}.reveal.is-visible{opacity:1;transform:translateY(0)}
+.scroll-progress{position:fixed;top:0;left:0;width:100%;height:3px;z-index:100;background:transparent;pointer-events:none}.scroll-progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#20b956,#8affaa);box-shadow:0 0 12px rgba(72,244,128,.65)}
+.hero-visual img{transition:transform .5s cubic-bezier(.2,.7,.2,1),filter .5s}.hero-visual:hover img{transform:translateY(-4px) scale(1.008);filter:saturate(1.08)}
+.btn,.nav-cta,.text-link,.contact-grid a{will-change:transform}
+@media(max-width:850px){.topbar{background:rgba(6,27,18,.97)}.topbar nav>a{color:#d4efda}.hero{min-height:0}.hero:after{animation-duration:18s}}
+@media(max-width:520px){.hero{background:radial-gradient(ellipse at 80% 20%,rgba(51,235,112,.17),transparent 40%),linear-gradient(145deg,#061a12,#0b2a1b)}.hero-visual img{box-shadow:0 16px 45px rgba(0,0,0,.3)}}
+@media(prefers-reduced-motion:reduce){.hero:after{animation:none}.reveal{opacity:1;transform:none;transition:none}}
