@@ -45,3 +45,27 @@ footer{background:#102126;color:#c8d8d1;padding:25px 8vw;gap:18px}footer a{color
 @media(max-width:520px){.topbar{padding:10px 5vw}.brand{font-size:25px}.nav-cta{padding:9px 12px}.topbar nav{gap:16px}.language-switch{margin-left:0}.lang-btn{padding:5px 8px}.hero{padding:54px 6vw 58px;gap:35px}.hero h1{font-size:clamp(57px,17vw,78px);letter-spacing:-.075em}.hero h2{font-size:17px}.intro{font-size:14px}.actions{flex-wrap:wrap}.btn{flex:1 1 auto;text-align:center}.quickfacts{font-size:10px}.hero-visual{padding:0 8px 8px 0}.hero-visual:before{inset:15px -1px -1px 15px}.hero-visual img{height:330px}.visual-tag{left:-7px;bottom:20px;padding:12px 14px}.visual-tag span{font-size:13px}.strip{justify-content:center;gap:10px 16px;font-size:9px}.strip i{display:none}.section{padding:66px 6vw}.section h2{font-size:clamp(34px,10vw,46px)}.lead{font-size:18px}.skill-grid,.project-grid,.cert-grid,.contact-grid{grid-template-columns:1fr}.skill-grid article{min-height:0}.gallery{grid-template-columns:1fr}.gallery .large{grid-column:auto}.gallery img,.gallery .large img{height:245px}.timeline{margin-left:8px;padding-left:25px}.timeline article:before{left:-31px}.timeline h3{font-size:19px}.contact-grid b{font-size:14px}footer{padding:22px 6vw;font-size:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 .skip-link{position:absolute;left:12px;top:-60px;z-index:20;background:#fff;color:#14252b;padding:10px 14px;border-radius:8px;box-shadow:var(--shadow)}.skip-link:focus{top:12px}
+
+/* Human-centred finishing layer */
+:root{--lavender:#e8e7f1;--warm:#fbf4e9}
+.human-note{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:34px 9vw;background:var(--warm);border-bottom:1px solid #eee4d5}
+.human-note-inner{max-width:760px}.handwritten{font:italic 600 15px 'Space Grotesk';color:var(--teal)}
+.human-note-inner p{font:500 clamp(19px,2.4vw,27px)/1.45 'Space Grotesk';letter-spacing:-.025em;margin:8px 0;color:#34464a}
+.human-note-byline,.journey-kicker{font-size:9px;letter-spacing:1.7px;font-weight:700;color:#87918c}
+.human-note-side{display:flex;align-items:center;gap:12px;color:#62716e;font-size:11px;line-height:1.5;white-space:nowrap}
+.note-dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 7px rgba(228,94,61,.12)}
+.journey-card{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;margin:42px 0 26px;padding:30px;border-radius:22px;background:linear-gradient(125deg,#edf3ee,#f4eee8);border:1px solid #e1e8e1}
+.journey-card h3{font:600 clamp(22px,3vw,30px)/1.2 'Space Grotesk';letter-spacing:-.04em;margin:10px 0}
+.journey-card p{font-size:13px;line-height:1.8;color:#617078;max-width:570px}
+.journey-card ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.journey-card li{display:grid;gap:9px;justify-items:center;padding:15px 5px;border-radius:14px;background:rgba(255,255,255,.75);font-size:10px;color:#53656a}
+.journey-card li b{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--ink);color:white;font-size:10px}
+.contact-invite{display:grid;grid-template-columns:auto 1fr;column-gap:13px;align-items:center;max-width:590px;margin:25px 0 10px;padding:17px 20px;background:#fff;border:1px solid #dce5de;border-radius:16px;color:#506168;font-size:13px}
+.invite-icon{grid-row:span 2;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#fbe8df;color:var(--accent);font-size:19px}
+.contact-invite b{font:600 15px 'Space Grotesk';color:var(--ink)}
+.gallery img{cursor:zoom-in}.gallery img:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.image-viewer{position:fixed;inset:0;z-index:50;background:rgba(9,22,26,.94);display:grid;place-items:center;padding:28px}
+.image-viewer img{max-width:min(1100px,94vw);max-height:85vh;object-fit:contain;border-radius:12px;box-shadow:0 25px 90px #0008}
+.viewer-close{position:absolute;top:18px;right:20px;border:1px solid #ffffff66;background:#ffffff18;color:white;width:44px;height:44px;border-radius:50%;font-size:28px;cursor:pointer}
+@media(max-width:700px){.human-note{padding:27px 7vw;align-items:flex-start;flex-direction:column;gap:15px}.journey-card{grid-template-columns:1fr;padding:22px}.journey-card ol{gap:5px}.journey-card li{font-size:9px}.contact-invite{font-size:12px}}
+@media(max-width:390px){.journey-card ol{grid-template-columns:repeat(2,1fr)}}
